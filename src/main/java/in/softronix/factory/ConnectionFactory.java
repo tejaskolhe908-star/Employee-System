@@ -13,7 +13,7 @@ public class ConnectionFactory {
 		try {
 			Class.forName("com.mysql.cj.jdbc.Driver");
 			
-			con=DriverManager.getConnection("jdbc:mysql://localhost:3306/webempdb","root","root");
+			con=DriverManager.getConnection("jdbc:mysql://localhost:3306/webempdb","your_username","you_actual_password");
 			
 		} catch (ClassNotFoundException | SQLException e) {
 			
